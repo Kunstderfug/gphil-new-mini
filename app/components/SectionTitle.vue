@@ -13,9 +13,9 @@
 
         <div class="w-16 h-0.5 bg-linear-to-r from-pink-500/70 to-purple-500/70 rounded-full"></div>
 
-        <p v-if="subtitle" class="text-sm md:text-base text-gray-400 max-w-2xl mx-auto" :class="{ 'mt-1': true }">
-            {{ subtitle }}
-        </p>
+        <div v-if="subtitle || $slots.subtitle" class="text-sm md:text-base text-gray-400 max-w-2xl mx-auto mt-1">
+            <slot name="subtitle">{{ subtitle }}</slot>
+        </div>
     </div>
 </template>
 
