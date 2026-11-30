@@ -45,17 +45,7 @@ const channelVideos = [
                     :key="video.id"
                     class="youtube-card bg-white/5 border border-white/10 backdrop-blur-md rounded-2xl overflow-hidden shadow-lg transition-all duration-300 hover:bg-white/10 hover:-translate-y-1 hover:shadow-2xl"
                 >
-                    <div class="aspect-video">
-                        <iframe
-                            :src="`https://www.youtube.com/embed/${video.id}`"
-                            :title="video.title"
-                            frameborder="0"
-                            loading="lazy"
-                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-                            allowfullscreen
-                            class="w-full h-full"
-                        ></iframe>
-                    </div>
+                    <ConsentYoutubeEmbed :video-id="video.id" :title="video.title" />
                     <div class="p-4">
                         <h3 class="font-semibold text-white/70 text-sm md:text-base mb-1">
                             {{ video.title }}
@@ -68,15 +58,6 @@ const channelVideos = [
 </template>
 
 <style scoped>
-iframe {
-    border-radius: 0.5rem;
-}
-
-iframe:focus {
-    outline: 2px solid rgba(147, 51, 234, 0.5);
-    outline-offset: 2px;
-}
-
 /* Simple fade/slide-in motion */
 .youtube-channel-section {
     opacity: 0;

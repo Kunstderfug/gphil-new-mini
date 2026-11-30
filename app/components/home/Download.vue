@@ -15,17 +15,17 @@ const platforms = [
         <section>
             <HomeContentCard gradient wrapper-class="p-6 sm:p-8 my-6">
                 <div class="flex flex-col items-center text-center gap-4">
-                    <span class="text-sm font-semibold uppercase tracking-[0.2em] text-pink-400/70">Available Now</span>
+                    <span class="text-sm font-semibold uppercase tracking-[0.2em] text-pink-400/70">Practice and performance</span>
 
                     <h3 class="text-3xl sm:text-4xl font-bold text-white/80">
-                        A virtual orchestra built for real musical freedom
+                        A musician’s tool for orchestral accompaniment
                     </h3>
 
                     <div class="w-12 h-0.5 bg-linear-to-r from-pink-500/70 to-purple-500/70 rounded-full"></div>
 
                     <p class="text-base font-medium text-gray-400 max-w-md">
-                        Practice and perform concertos with orchestral accompaniment that supports your interpretation,
-                        not the other way around.
+                        I’m pianist Viacheslav Gryaznov. I built GPhil to share with other musicians, so you can practice
+                        and perform concertos with control over tempo, sections, and orchestral balance.
                     </p>
 
                     <span class="text-sm font-semibold uppercase tracking-[0.2em] text-white/60 mt-2">Download</span>
@@ -54,15 +54,20 @@ const platforms = [
         </section>
 
         <!-- WEB VERSION -->
-        <div class="hidden lg:flex flex-col items-center justify-center gap-3 mt-8">
-            <p class="text-xl font-medium text-white/70 text-center mb-0!">You can try GPhil in the web version</p>
-            <p class="text-base font-medium text-gray-500 text-center mt-0!">
-                (in development, only for large screens so far)
+        <div class="flex flex-col items-center justify-center gap-3 mt-8 px-4">
+            <h3 class="text-2xl font-semibold text-white/80 text-center mb-0!">Practice in your browser</h3>
+            <p class="text-base text-gray-300 text-center max-w-2xl mt-0!">
+                Open GPhil Web to practice. Sign in with the same GPhil account to use your existing
+                Pro access for Score View, orchestral layers, and playback of saved volume curves.
+            </p>
+            <p class="text-sm text-gray-300 text-center max-w-2xl mt-0!">
+                GPhil Web works best on a tablet or computer. Recording and tempo-curve editing and playback are available in the
+                native apps, and are not available on the web yet.
             </p>
 
             <div class="w-full flex justify-center items-center mt-2">
                 <SoftLinkButton to="https://app.g-phil.app" target="_blank">
-                    <span>Let's go</span>
+                    <span>Open GPhil Web</span>
                     <UIcon name="i-quill:chevron-right" class="text-base" />
                 </SoftLinkButton>
             </div>

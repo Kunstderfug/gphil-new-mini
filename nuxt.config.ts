@@ -121,7 +121,6 @@ export default defineNuxtConfig({
         { rel: "icon", type: "image/png", sizes: "16x16", href: "/favicon-16.png?v=3" },
         { rel: "apple-touch-icon", sizes: "180x180", href: "/apple-touch-icon.png?v=3" },
         { rel: "manifest", href: "/manifest.webmanifest" },
-        { rel: "dns-prefetch", href: "https://www.youtube.com" },
         { rel: "dns-prefetch", href: "https://cdn.sanity.io" },
         { rel: "preconnect", href: "https://cdn.sanity.io", crossorigin: "" },
       ],

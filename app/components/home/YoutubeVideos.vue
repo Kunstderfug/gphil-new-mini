@@ -30,17 +30,7 @@ const videos = [
                     :key="video.id"
                     class="bg-white/5 border border-white/10 backdrop-blur-md rounded-2xl overflow-hidden shadow-lg transition-all duration-300 hover:bg-white/10 hover:-translate-y-1 hover:shadow-2xl"
                 >
-                    <div class="aspect-video">
-                        <iframe
-                            :src="`https://www.youtube.com/embed/${video.id}`"
-                            :title="video.title"
-                            frameborder="0"
-                            loading="lazy"
-                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-                            allowfullscreen
-                            class="w-full h-full"
-                        ></iframe>
-                    </div>
+                    <ConsentYoutubeEmbed :video-id="video.id" :title="video.title" />
                     <div class="px-5 py-4">
                         <h3 class="font-semibold text-white/70 text-base leading-snug">
                             {{ video.title }}
@@ -69,13 +59,4 @@ const videos = [
     animation: fade-in-up 0.7s ease-out both;
 }
 
-/* Custom styles for the YouTube embed wrapper */
-iframe {
-    border-radius: 1rem;
-}
-
-iframe:focus {
-    outline: 2px solid rgba(147, 51, 234, 0.5);
-    outline-offset: 2px;
-}
 </style>

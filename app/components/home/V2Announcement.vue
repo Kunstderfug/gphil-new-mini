@@ -25,11 +25,11 @@ const features: V2Feature[] = [
         id: "recording-sessions",
         title: "Recording and Replay Sessions",
         description:
-            "Capture sessions with exact timing so you can replay, export, or automate page turns in any score. Great for repeatable rehearsal and performance prep.",
+            "Record your own performance while GPhil plays the orchestra, then replay, mix, and export it. Recording is available in the native apps.",
         image: "/assets/recording-timeline.png",
         imageAlt: "GPhil recording and replay timeline",
         keyPoints: [
-            "Record full takes with audio or use lightweight events-only mode.",
+            "Capture your microphone as user audio takes.",
             "Replay reproduces section changes, transitions, and page turns.",
             "Export recordings on the new Recordings page — with or without user audio.",
         ],
@@ -62,9 +62,9 @@ const features: V2Feature[] = [
 ];
 
 const proTools = [
-    { id: "pdf-viewer", label: "In-app PDF score viewer" },
-    { id: "tempo-curves", label: "Tempo and volume curves, in-section loop segment" },
-    { id: "recording-sessions", label: "Record, replay, and export practice sessions" },
+    { id: "pdf-viewer", label: "Score View (PDF score viewer)" },
+    { id: "tempo-curves", label: "Tempo and volume curves" },
+    { id: "recording-sessions", label: "Recording, replay, and export in the native apps" },
     { id: "orchestral-layers", label: "Orchestral layers" },
 ];
 </script>
@@ -74,8 +74,9 @@ const proTools = [
         <SectionTitle eyebrow="Version 2 Released" title="What's New in GPhil v2">
             <template #subtitle>
                 <p class="m-0">
-                    Now offered in Lite and Pro tiers. Lite includes unlimited access to the GPhil library and all the
-                    core functionality from v1. Pro adds four tools:
+                    Start with free practice: choose sections and tempos, use the metronome, and play with the orchestra.
+                    GPhil Pro adds Score View, Recording, curves, and orchestral layers. Available features depend on your
+                    platform:
                 </p>
                 <ol class="mt-3 space-y-1 list-decimal list-inside text-left max-w-md mx-auto">
                     <li v-for="tool in proTools" :key="tool.id">
@@ -87,6 +88,10 @@ const proTools = [
                         </a>
                     </li>
                 </ol>
+                <p class="mt-4 mb-0">
+                    On the web, Pro includes Score View, orchestral layers, and playback of saved volume curves. Sign in
+                    with the same GPhil account to use Pro access you already have.
+                </p>
             </template>
         </SectionTitle>
 
