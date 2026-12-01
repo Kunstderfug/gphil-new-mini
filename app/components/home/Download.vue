@@ -18,15 +18,21 @@ const platforms = [
                     <span class="text-sm font-semibold uppercase tracking-[0.2em] text-pink-400/70">Practice and performance</span>
 
                     <h3 class="text-3xl sm:text-4xl font-bold text-white/80">
-                        A musician’s tool for orchestral accompaniment
+                        Rehearse with a virtual orchestra, whenever you want
                     </h3>
 
                     <div class="w-12 h-0.5 bg-linear-to-r from-pink-500/70 to-purple-500/70 rounded-full"></div>
 
                     <p class="text-base font-medium text-gray-400 max-w-md">
-                        I’m pianist Viacheslav Gryaznov. I built GPhil to share with other musicians, so you can practice
-                        and perform concertos with control over tempo, sections, and orchestral balance.
+                        I created GPhil so other musicians could rehearse at home, try things slowly or at full tempo,
+                        and feel ready for their first rehearsal with a real orchestra.
                     </p>
+
+                    <p class="text-base font-medium text-gray-400 max-w-md mt-0!">
+                        It can also bring orchestral accompaniment to classrooms, home concerts, small churches and
+                        libraries—places where a full orchestra can’t easily go.
+                    </p>
+                    <p class="text-sm text-gray-300 mt-0!">Viacheslav Gryaznov, pianist and creator of GPhil</p>
 
                     <span class="text-sm font-semibold uppercase tracking-[0.2em] text-white/60 mt-2">Download</span>
 
