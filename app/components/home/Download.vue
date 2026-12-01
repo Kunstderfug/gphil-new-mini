@@ -18,7 +18,7 @@ const platforms = [
                     <span class="text-sm font-semibold uppercase tracking-[0.2em] text-pink-400/70">Practice and performance</span>
 
                     <h3 class="text-3xl sm:text-4xl font-bold text-white/80">
-                        Rehearse with a virtual orchestra, whenever you want
+                        Built by a musician, for musicians
                     </h3>
 
                     <div class="w-12 h-0.5 bg-linear-to-r from-pink-500/70 to-purple-500/70 rounded-full"></div>
