@@ -7,6 +7,8 @@
     "dev": "nuxt dev",
     "generate": "nuxt generate",
     "preview": "nuxt preview",
+    "netlify:build": "bash scripts/netlify-local.sh build",
+    "netlify:publish": "bash scripts/netlify-local.sh publish",
     "postinstall": "nuxt prepare"
   },
   "dependencies": {

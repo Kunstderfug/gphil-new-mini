@@ -1,6 +1,6 @@
 # GPhil - Web Application
 
-GPhil is a web app that helps musicians practice or perform live an instrumental concerto with orchestral accompaniment. This is the Nuxt 3 port of the original Flutter application.
+This is GPhil's public website. The practice app runs separately at app.g-phil.app.
 
 ## Tech Stack
 
@@ -25,10 +25,24 @@ pnpm dev
 
 ## Production
 
+Build the public homepage locally through Netlify CLI:
+
 ```bash
-pnpm build
-pnpm preview
+corepack pnpm@10.34.9 run netlify:build
 ```
+
+Build and publish the finished `dist` directly to the existing homepage site:
+
+```bash
+corepack pnpm@10.34.9 run netlify:publish
+```
+
+Publishing requires `netlify login` or a `NETLIFY_AUTH_TOKEN` in the process
+environment. Never commit tokens. The script pins the Netlify CLI, keeps tool
+caches and temporary files on `/Volumes/DEV`, and uploads with `--no-build`.
+`netlify.toml` skips Git-triggered builds; keep the site's Netlify **Build status**
+set to **Stopped builds** to prevent cloud build workers from starting at all.
+Git pushes save source changes; publishing is a separate, explicit local command.
 
 ## Project Structure
 

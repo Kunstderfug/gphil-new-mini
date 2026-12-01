@@ -1,0 +1,10 @@
+"$schema" = "https://open-api.netlify.com/netlify.schema.json"
+
+[build]
+  command = "corepack pnpm@10.34.9 run generate"
+  publish = "dist"
+  # Local CLI publishing is the release path. Skip Git-triggered cloud builds.
+  ignore = "exit 0"
+
+[build.environment]
+  COREPACK_ENABLE_AUTO_PIN = "0"
