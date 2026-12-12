@@ -1,12 +1,14 @@
 <script lang="ts" setup>
+const appStoreUrl = "https://apps.apple.com/us/app/gphil/id6740543718";
 const platforms = [
-    { name: "macOS", icon: "/assets/macos.webp", url: "https://apps.apple.com/us/app/gphil/id6740543718" },
-    { name: "iPad", icon: "/assets/ios.webp", url: "https://apps.apple.com/us/app/gphil/id6740543718" },
-    // {
-    //     name: "Windows",
-    //     icon: "/assets/windows.svg",
-    //     url: "https://apps.microsoft.com/store/detail/9PKKZ2P2DLDG?cid=DevShareMCLPCB",
-    // },
+    { name: "macOS", store: "App Store", icon: "/assets/macos.webp", url: appStoreUrl },
+    { name: "iPad", store: "App Store", icon: "/assets/ios.webp", url: appStoreUrl },
+    {
+        name: "Windows",
+        store: "Microsoft Store",
+        icon: "/assets/windows.svg",
+        url: "https://apps.microsoft.com/detail/9pkkz2p2dldg",
+    },
 ];
 </script>
 
@@ -36,23 +38,27 @@ const platforms = [
 
                     <span class="text-sm font-semibold uppercase tracking-[0.2em] text-white/60 mt-2">Download</span>
 
-                    <div class="grid grid-cols-2 gap-4 sm:gap-6 w-full max-w-md">
+                    <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 sm:gap-4 w-full max-w-2xs sm:max-w-lg">
                         <NuxtLink
                             v-for="platform in platforms"
                             :key="platform.name"
                             :to="platform.url"
                             target="_blank"
-                            class="flex flex-col items-center gap-3 p-4 rounded-lg bg-white/5 border border-white/10 hover:bg-white/10 transition-all duration-300 hover:scale-105"
+                            :aria-label="`GPhil for ${platform.name} on the ${platform.store} (opens in a new tab)`"
+                            class="flex sm:flex-col items-center justify-center gap-3 p-3 sm:py-4 rounded-lg bg-white/5 border border-white/10 hover:bg-white/10 transition-colors focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-pink-300"
                         >
-                            <div class="w-12 h-12 flex items-center justify-center overflow-hidden rounded">
-                                <NuxtImg
+                            <div class="size-9 sm:size-12 shrink-0">
+                                <img
                                     :src="platform.icon"
-                                    :alt="platform.name"
+                                    alt=""
                                     class="w-full h-full object-contain"
                                     loading="lazy"
                                 />
                             </div>
-                            <span class="text-sm font-semibold text-white/70">{{ platform.name }}</span>
+                            <span class="flex flex-col text-left sm:text-center w-28 sm:w-auto whitespace-nowrap">
+                                <span class="text-sm font-semibold text-white/80">{{ platform.name }}</span>
+                                <span class="text-xs text-gray-300">{{ platform.store }}</span>
+                            </span>
                         </NuxtLink>
                     </div>
                 </div>
