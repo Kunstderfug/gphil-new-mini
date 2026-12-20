@@ -34,6 +34,7 @@ rm -rf "$repo_dir/.netlify/functions-internal" "$repo_dir/.netlify/functions"
 netlify_cli build --offline --context production
 test -s dist/index.html
 test -s dist/privacy/index.html
+test -s dist/terms/index.html
 
 if [[ "$mode" == publish ]]; then
   # Explicitly select the existing homepage, never create or infer another site.
