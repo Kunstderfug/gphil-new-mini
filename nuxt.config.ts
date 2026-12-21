@@ -59,6 +59,9 @@ export default defineNuxtConfig({
     },
     workbox: {
       navigateFallback: "/",
+      // Netlify adds a trailing slash to page URLs. Never serve the cached
+      // homepage for a deep link that missed the slashless precache entry.
+      navigateFallbackAllowlist: [/^\/(?:\?.*)?$/],
       globPatterns: ["**/*.{js,css,html,png,svg,ico,woff,woff2}"],
       runtimeCaching: [
         {
